@@ -39,3 +39,17 @@ This project uses a webcam to detect hand landmarks in real time, classifies the
 ## Setup & Usage
 
 1. Install dependencies:
+```
+python -m pip install -r requirements.txt pywin32
+python predict.py
+```
+
+
+## Web Demo (Streamlit, runs locally)
+
+Shows the camera feed, detected sign and browser speech in a web page.
+
+```
+python -m pip install -r requirements.txt
+python -m streamlit run local_app.py
+```
